@@ -1,0 +1,68 @@
+{
+  "name": "空间源移植订阅",
+  "plugins": [
+    {
+      "id": "com.spatial.huangguo",
+      "name": "黄果短剧",
+      "version": "2.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "黄果短剧（huangguotv.tv）：原创/AI短剧/AI漫剧、真人/动漫/精选AV、榜单与标签筛选、详情选集与 HLS 直连；含成人内容，请确认已满 18 岁。",
+      "manifest": "packages/huangguo.idjplugin"
+    },
+    {
+      "id": "com.spatial.youzi",
+      "name": "柚子短剧",
+      "version": "1.0.1",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "柚子短剧（youzidj.com）：AI短剧/AI成人/AI换脸/AI魔改分类分页、搜索、多季详情与 HLS 播放；访客凭证由宿主 Cookie 自动维持；含成人内容。",
+      "manifest": "packages/youzi.idjplugin"
+    },
+    {
+      "id": "com.spatial.chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.5",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "橙果短剧（chengguodj.com）：原创/AI短剧/AI魔改/AI漫剧频道分页、搜索、详情与 HLS 直连；接口 AES+签名；含成人内容。",
+      "manifest": "packages/chengguo.idjplugin"
+    },
+    {
+      "id": "com.spatial.yeguo",
+      "name": "野果短剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "野果短剧（yeguodj.com）：探索/排行榜/原创分类、搜索、详情选集与 HLS 播放；响应 AES-128-CBC 加密并校验签名；封面宿主解密；含成人内容。",
+      "manifest": "packages/yeguo.idjplugin"
+    },
+    {
+      "id": "com.spatial.iqiyizy",
+      "name": "爱奇艺资源站",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": true,
+      "description": "爱奇艺资源站（iqiyizy.com）：MacCMS 采集接口，分类分页、搜索、详情与播放；含成人内容。",
+      "manifest": "packages/iqiyizy.idjplugin"
+    },
+    {
+      "id": "com.spatial.hanime16",
+      "name": "H動漫 hanime16",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": true,
+      "description": "H動漫 hanime16（www.hanime16.com）：HTML 目录分页、搜索、详情与多清晰度 MP4；含成人内容。",
+      "manifest": "packages/hanime16.idjplugin"
+    },
+    {
+      "id": "com.spatial.lovebox",
+      "name": "18PORNY",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": true,
+      "description": "18PORNY（lovebox.xm0108.lol / www.18porny.cloud）：Nuxt 目录分页、搜索、详情与页面内 m3u8 直连；含成人内容。",
+      "manifest": "packages/lovebox.idjplugin"
+    }
+  ]
+}
