@@ -4,10 +4,10 @@
     {
       "id": "com.spatial.huangguo",
       "name": "黄果短剧",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "黄果短剧（huangguotv.tv）：原创/AI短剧/AI漫剧、真人/动漫/精选AV、榜单与标签筛选、详情选集与 HLS 直连；含成人内容，请确认已满 18 岁。",
+      "description": "黄果短剧（huangguotv.tv）：原创/AI短剧/AI漫剧、真人/动漫/精选AV、榜单与标签分页、全文搜索、详情选集与 HLS 直连；含成人内容，请确认已满 18 岁。",
       "manifest": "packages/huangguo.idjplugin"
     },
     {
@@ -31,7 +31,7 @@
     {
       "id": "com.spatial.yeguo",
       "name": "野果短剧",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "shortdrama",
       "adult": true,
       "description": "野果短剧（yeguodj.com）：探索/排行榜/原创分类、搜索、详情选集与 HLS 播放；响应 AES-128-CBC 加密并校验签名；封面宿主解密；含成人内容。",
