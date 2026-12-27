@@ -58,7 +58,7 @@
     {
       "id": "com.iduanju.hp.popkontv-shortvideo",
       "name": "PopkonTV 短视频",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "shortdrama",
       "adult": true,
       "description": "韩国主播短视频，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
