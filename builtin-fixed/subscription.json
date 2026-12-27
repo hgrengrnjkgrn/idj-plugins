@@ -11,15 +11,6 @@
       "manifest": "packages/subvod.idjplugin"
     },
     {
-      "id": "com.pojiaai.duanjutv",
-      "name": "短剧TV",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": false,
-      "description": "短剧聚合站：分类/搜索/详情/播放",
-      "manifest": "packages/duanjutv.idjplugin"
-    },
-    {
       "id": "com.pojiaai.duanjujui",
       "name": "短剧剧",
       "version": "1.0.0",
@@ -108,15 +99,6 @@
       "adult": true,
       "description": "竖屏短视频推荐，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
       "manifest": "packages/hp-tikporn.idjplugin"
-    },
-    {
-      "id": "com.iduanju.hp.rouvideo-drama",
-      "name": "肉视频短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "AI短剧，支持推荐、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "packages/hp-rouvideo-drama.idjplugin"
     },
     {
       "id": "com.iduanju.shanekids",
